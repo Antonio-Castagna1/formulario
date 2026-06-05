@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlbumOfTheYear - Registro y Contacto</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>AlbumOfTheYear</h1>
+        <p>Unite a una gran comunidad y contanos tus opiniones sobre la musica mas reciente.</p>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Registro de Usuario</h2>
+
+        <form action="https://submit-form.com/HD4uEvhbY" method="post">
+
+            <fieldset>
+                <legend>Información Personal</legend>
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" autocomplete="name" minlength="3" required>
+                <br><br>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@gmail.com" autocomplete="email" required>
+                <br><br>
+
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" autocomplete="new-password" minlength="8" required>
+                <br><br>
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="13" max="120" required>
+                <br>
+
+                <label for="fechaNacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Perfil del Oyente</legend>
+
+                <label for="usuario">Nombre de usuario:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Entre 5 y 12 caracteres" pattern="[A-Za-z0-9]{5,12}" minlength="5" maxlength="12" aria-label="Nombre de usuario" required>
+                <br>
+
+                <label for="pais">País:</label>
+                <select id="pais" name="pais" required>
+                    <option value="">Seleccione un país</option>
+                    <option>Argentina</option>
+                    <option>Chile</option>
+                    <option>Uruguay</option>
+                    <option>Brasil</option>
+                    <option>Paraguay</option>
+                    <option>España</option>
+                    <option>México</option>
+                </select>
+                <br>
+
+                <label for="ciudad">Ciudad de residencia:</label>
+                <input type="text" id="ciudad" name="ciudad" list="ciudades" placeholder="Escriba o seleccione una ciudad" required>
+
+                <datalist id="ciudades">
+                    <option value="Buenos Aires">
+                    <option value="Córdoba">
+                    <option value="Rosario">
+                    <option value="Mendoza">
+                    <option value="Mar del Plata">
+                    <option value="Santiago">
+                    <option value="Montevideo">
+                </datalist>
+
+                <br>
+
+                <p>Género:</p>
+
+                <input type="radio" id="masculino" name="genero" value="Masculino" required>
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" id="femenino" name="genero" value="Femenino">
+                <label for="femenino">Femenino</label>
+
+                <input type="radio" id="otro" name="genero" value="Otro">
+                <label for="otro">Otro</label>
+
+                <br>
+
+                <p>Intereses de Generos musicales:</p>
+
+                <input type="checkbox" id="Pop" name="intereses" value="Pop">
+                <label for="Pop">Pop</label>
+
+                <input type="checkbox" id="Rock" name="intereses" value="Rock">
+                <label for="Rock">Rock</label>
+
+                <input type="checkbox" id="Metal" name="intereses" value="Metal">
+                <label for="Metal">Metal</label>
+
+                <input type="checkbox" id="Rap" name="intereses" value="Rap">
+                <label for="Rap">Rap</label>
+
+                <input type="checkbox" id="Rhythm and Blues" name="intereses" value="Rhythm and Blues">
+                <label for="Rhythm and Blues">Rhythm and Blues</label>
+
+                <input type="checkbox" id="Indie" name="intereses" value="Indie">
+                <label for="Indie">Indie</label>
+
+                <br>
+
+                <label for="bio">¿Qué tipo de oyente sos?</label>
+                <br>
+                <textarea id="bio" name="biografia" rows="5" cols="40" maxlength="250" placeholder="Contanos sobre tus albums y canciones favoritas..."></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Registrarse</button>
+
+        </form>
+    </section>
+
+    <br>
+
+    <section>
+        <h2>Contacto y Soporte</h2>
+
+        <form action="https://submit-form.com/HD4uEvhbY" method="POST">
+
+            <label for="contactoNombre">Nombre:</label>
+            <input type="text" id="contactoNombre" name="contactoNombre" required>
+            <br><br>
+
+            <label for="contactoEmail">Correo electrónico:</label>
+            <input type="email" id="contactoEmail" name="contactoEmail" required>
+            <br>
+
+            <label for="motivo">Motivo de contacto:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="">Seleccione una opción</option>
+                <option>Problema con la aplicacion</option>
+                <option>Consulta sobre musica</option>
+                <option>Sugerencia</option>
+                <option>Reportar un error</option>
+                <option>Otro</option>
+            </select>
+            <br>
+
+            <label for="mensaje">Mensaje:</label>
+            <br>
+            <textarea id="mensaje" name="mensaje" rows="6" cols="40" placeholder="Escriba aquí su consulta" required></textarea>
+
+            <br>
+
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Acepto los términos y condiciones</label>
+
+            <br>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+    </section>
+
+</body>
+</html>
